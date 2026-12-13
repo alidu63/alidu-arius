@@ -56,7 +56,9 @@ h2 small{display:block;font-size:16px;color:var(--v);font-weight:600;letter-spac
 .ascolta{font:600 15px Lexend,sans-serif;background:var(--pan);color:var(--g);border:1px solid var(--ln);border-radius:12px;padding:10px 16px;cursor:pointer}
 .ascolta:hover{border-color:var(--g)}
 video{width:100%;border-radius:18px;border:1px solid var(--ln);background:#000}
-.scarica{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.scarica{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+.prova{display:inline-block;font-size:12px;font-weight:700;color:#10120a;background:var(--g);border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+@media (max-width:1100px){.scarica{grid-template-columns:repeat(2,1fr)}}
 .scheda{background:var(--pan);border:1px solid var(--ln);border-radius:18px;padding:24px;display:flex;flex-direction:column}
 .scheda h3{margin:0 0 4px;font-size:24px}
 .scheda .chi{color:var(--v);font-weight:600;font-size:14px;margin-bottom:12px}
@@ -94,7 +96,7 @@ footer{border-top:1px solid var(--ln);padding:34px 0 90px;color:var(--ten);font-
   <button class="bott pieno" id="tutto">▶ CHE COSA È Alidu Arius: te lo racconta Elsa</button>
   <a class="bott" href="#scarica">SCARICA L'APP</a>
  </div>
- <p class="nota">Per telefoni e tablet Android, per Mac e per iPad. Gratis.</p>
+ <p class="nota">Per telefoni e tablet Android, per Mac, per Windows e per iPad. Gratis.</p>
 </div></div>
 
 <section id="racconto"><div class="giro">
@@ -121,6 +123,11 @@ footer{border-top:1px solid var(--ln);padding:34px 0 90px;color:var(--ten);font-
    <h3>Mac</h3><div class="chi">macOS 10.13 o più recente, Intel e Apple</div>
    <ol><li>Scarica il file e aprilo con un doppio clic.</li><li>Trascina Alidu Arius nella cartella Applicazioni.</li><li>Alla prima apertura il Mac avvisa: vai in Impostazioni di Sistema, Privacy e sicurezza, e premi «Apri comunque». Poi si apre sempre.</li></ol>
    <a class="bott pieno" href="https://github.com/alidu63/alidu-arius/releases/latest/download/Alidu_Arius_Mac.dmg">SCARICA PER MAC</a>
+  </div>
+  <div class="scheda">
+   <h3>Windows <span class="prova">IN PROVA</span></h3><div class="chi">Windows 10 e 11, 64 bit</div>
+   <ol><li>Scarica il file e aprilo.</li><li>Se compare «Windows ha protetto il PC», premi «Ulteriori informazioni» e poi «Esegui comunque».</li><li>Segui i passi dell'installazione: alla fine Alidu Arius si apre da solo.</li><li>È una versione nuova: se qualcosa non va, scrivilo a Dario.</li></ol>
+   <a class="bott pieno" href="https://github.com/alidu63/alidu-arius/releases/latest/download/Alidu_Arius_Windows.exe">SCARICA PER WINDOWS</a>
   </div>
   <div class="scheda ip">
    <h3>iPad</h3><div class="chi">Solo iPad con AppSync, da iOS 9</div>
