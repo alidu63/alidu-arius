@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alidu Arius by Amabile Dario · il compagno di studio per ogni strumento</title>
+<meta name="description" content="Alidu Arius suona con te: accordi, scale, arpeggi e improvvisazione su più di seicento brani. Per Android, Mac e iPad. Te lo racconta Elsa.">
+<meta property="og:title" content="Alidu Arius by Amabile Dario">
+<meta property="og:description" content="Il compagno di studio per qualunque strumento. Te lo racconta Elsa.">
+<meta property="og:image" content="img/ar1.jpg">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07080a;--pan:#13161a;--ln:#2d343b;--ink:#f2f5ea;--ten:#b9c2a6;--v:#3dff2e;--a:#ff8c1a;--g:#f4ff2a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Lexend,system-ui,sans-serif}
+a{color:var(--g)}
+.giro{max-width:1100px;margin:0 auto;padding:0 22px}
+header.su{position:sticky;top:0;z-index:20;background:rgba(7,8,10,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+header.su .giro{display:flex;align-items:center;gap:14px;height:64px}
+header.su b{color:var(--g);font-size:15px}
+header.su nav{margin-left:auto;display:flex;gap:18px}
+header.su nav a{color:var(--ten);text-decoration:none;font-size:15px}
+header.su nav a:hover{color:var(--ink)}
+.marchio{width:38px;height:38px}
+.eroe{padding:70px 0 40px;text-align:center;background:radial-gradient(60% 50% at 50% 0%,rgba(61,255,46,.13),transparent 70%),radial-gradient(40% 40% at 85% 30%,rgba(255,140,26,.10),transparent 70%)}
+.eroe .marchio{width:120px;height:120px}
+h1{font-size:clamp(46px,9vw,92px);line-height:1;margin:18px 0 8px;font-weight:800;letter-spacing:-1px}
+h1 .v{color:var(--v)}h1 .a{color:var(--a)}
+.di{font-size:20px;margin:0 0 18px}
+.motto{font-size:clamp(20px,3vw,27px);color:var(--ten);max-width:760px;margin:0 auto 30px}
+.bott{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 17px Lexend,sans-serif;border-radius:14px;padding:16px 26px;cursor:pointer;text-decoration:none;border:2px solid var(--g);background:transparent;color:var(--g);transition:transform .15s,background .15s}
+.bott:hover{transform:translateY(-2px)}
+.bott.pieno{background:var(--v);border-color:var(--v);color:#07080a}
+.bott.ar{border-color:var(--a);color:var(--a)}
+.righe{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.nota{color:var(--ten);font-size:15px;margin-top:14px}
+#barra{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--g);color:#10120a;display:none;align-items:center;gap:14px;padding:12px 22px;font-weight:600}
+#barra.su{display:flex}
+#barra span{flex:1}
+#barra button{font:700 15px Lexend,sans-serif;background:#10120a;color:var(--g);border:0;border-radius:10px;padding:9px 16px;cursor:pointer}
+section{padding:60px 0}
+h2{font-size:clamp(30px,4.5vw,44px);margin:0 0 12px;line-height:1.15}
+h2 small{display:block;font-size:16px;color:var(--v);font-weight:600;letter-spacing:.5px;margin-bottom:6px}
+.capitolo{display:grid;grid-template-columns:1fr 300px;gap:46px;align-items:center;padding:40px 0;border-top:1px solid var(--ln)}
+.capitolo:nth-child(even){grid-template-columns:300px 1fr}
+.capitolo:nth-child(even) .foto{order:-1}
+.capitolo h3{font-size:30px;margin:0 0 10px}
+.capitolo h3 i{font-style:normal;color:var(--a);font-size:18px;display:block;margin-bottom:4px}
+.capitolo p{color:var(--ten);font-size:19px;margin:0 0 18px}
+.capitolo.ora{background:linear-gradient(90deg,rgba(244,255,42,.07),transparent);border-radius:18px;padding-left:18px;padding-right:18px}
+.capitolo.ora h3{color:var(--g)}
+.foto img{width:100%;border-radius:30px;border:6px solid #2a3036;box-shadow:0 20px 60px rgba(0,0,0,.6);display:block}
+.ascolta{font:600 15px Lexend,sans-serif;background:var(--pan);color:var(--g);border:1px solid var(--ln);border-radius:12px;padding:10px 16px;cursor:pointer}
+.ascolta:hover{border-color:var(--g)}
+video{width:100%;border-radius:18px;border:1px solid var(--ln);background:#000}
+.scarica{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.scheda{background:var(--pan);border:1px solid var(--ln);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.scheda h3{margin:0 0 4px;font-size:24px}
+.scheda .chi{color:var(--v);font-weight:600;font-size:14px;margin-bottom:12px}
+.scheda ol{color:var(--ten);font-size:15px;padding-left:20px;margin:0 0 18px;flex:1}
+.scheda .bott{width:100%}
+.scheda.ip .chi{color:var(--a)}
+footer{border-top:1px solid var(--ln);padding:34px 0 90px;color:var(--ten);font-size:14px;text-align:center}
+@media (max-width:820px){
+ header.su nav{display:none}
+ .capitolo,.capitolo:nth-child(even){grid-template-columns:1fr;gap:22px}
+ .capitolo:nth-child(even) .foto{order:0}
+ .foto{max-width:300px;margin:0 auto}
+ .scarica{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="su"><div class="giro">
+ <svg class="marchio" viewBox="0 0 108 108" aria-hidden="true"><use href="#logo"/></svg>
+ <b>Alidu Arius by Amabile Dario</b>
+ <nav><a href="#racconto">Che cos'è</a><a href="#video">Il video</a><a href="#scarica">Scarica</a></nav>
+</div></header>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+ <g id="logo"><circle cx="54" cy="54" r="42" fill="#13161a"/><path d="M24 52a30 30 0 0 1 60 0z" fill="#3dff2e"/><path d="M84 56a30 30 0 0 1-60 0z" fill="#ff8c1a"/>
+ <path d="M49 34h10l12 40H61l-2.4-9h-9.2L47 74H37zM51.6 56.5h4.8L54 46.5z" fill="#07080a" fill-rule="evenodd"/></g>
+</defs></svg>
+
+<div class="eroe"><div class="giro">
+ <svg class="marchio" viewBox="0 0 108 108" role="img" aria-label="Il marchio di Alidu Arius"><use href="#logo"/></svg>
+ <h1><span class="v">Alidu</span> <span class="a">Arius</span></h1>
+ <p class="di">by Amabile Dario</p>
+ <p class="motto">Il compagno di studio che suona con te, qualunque strumento tu abbia in mano. Un giro suona lui, un giro suoni tu.</p>
+ <div class="righe">
+  <button class="bott pieno" id="tutto">▶ CHE COSA È Alidu Arius: te lo racconta Elsa</button>
+  <a class="bott" href="#scarica">SCARICA L'APP</a>
+ </div>
+ <p class="nota">Per telefoni e tablet Android, per Mac e per iPad. Gratis.</p>
+</div></div>
+
+<section id="racconto"><div class="giro">
+ <h2><small>IL RACCONTO DI ELSA</small>Che cosa sa fare Alidu Arius</h2>
+ <p style="color:var(--ten);font-size:19px;max-width:760px">Elsa è la voce che vive dentro l'app. Qui ti racconta tutto in pochi minuti: premi «Ascolta Elsa» sul capitolo che ti interessa, oppure il pulsante verde in alto per sentirla dall'inizio alla fine.</p>
+ <div id="capitoli"></div>
+</div></section>
+
+<section id="video"><div class="giro">
+ <h2><small>IL VIDEO</small>Alidu Arius in dieci minuti</h2>
+ <video controls preload="metadata" poster="img/ar1.jpg" src="presentazione.mp4"></video>
+</div></section>
+
+<section id="scarica"><div class="giro">
+ <h2><small>SCARICA</small>Scegli il tuo apparecchio</h2>
+ <p style="color:var(--ten);font-size:19px;max-width:760px">Alidu Arius è gratis. Scarica il file adatto e segui i passi: si fa una volta sola.</p>
+ <div class="scarica">
+  <div class="scheda">
+   <h3>Android</h3><div class="chi">Telefoni e tablet, da Android 8 in poi</div>
+   <ol><li>Scarica il file dal telefono.</li><li>Aprilo: il telefono chiede di permettere l'installazione da questa fonte. Rispondi sì.</li><li>Premi Installa, poi Apri.</li></ol>
+   <a class="bott pieno" href="https://github.com/alidu63/alidu-arius/releases/latest/download/Alidu_Arius_Android.apk">SCARICA PER ANDROID</a>
+  </div>
+  <div class="scheda">
+   <h3>Mac</h3><div class="chi">macOS 10.13 o più recente, Intel e Apple</div>
+   <ol><li>Scarica il file e aprilo con un doppio clic.</li><li>Trascina Alidu Arius nella cartella Applicazioni.</li><li>Alla prima apertura il Mac avvisa: vai in Impostazioni di Sistema, Privacy e sicurezza, e premi «Apri comunque». Poi si apre sempre.</li></ol>
+   <a class="bott pieno" href="https://github.com/alidu63/alidu-arius/releases/latest/download/Alidu_Arius_Mac.dmg">SCARICA PER MAC</a>
+  </div>
+  <div class="scheda ip">
+   <h3>iPad</h3><div class="chi">Solo iPad con AppSync, da iOS 9</div>
+   <ol><li>Questa versione non passa dall'App Store.</li><li>Si installa solo su un iPad sbloccato con AppSync, con un programma come Sideloadly o ideviceinstaller.</li><li>Funziona anche sui vecchi iPad 2.</li></ol>
+   <a class="bott ar" href="https://github.com/alidu63/alidu-arius/releases/latest/download/Alidu_Arius_iPad.ipa">SCARICA PER IPAD</a>
+  </div>
+ </div>
+</div></section>
+
+<footer><div class="giro">
+ <svg class="marchio" viewBox="0 0 108 108" aria-hidden="true"><use href="#logo"/></svg>
+ <p>Alidu Arius · METODO ALIDU · ideato e realizzato da Amabile Dario</p>
+ <p>La voce di Elsa è una voce sintetica.</p>
+</div></footer>
+
+<div id="barra"><span id="barraTesto">Elsa sta parlando</span><button id="ferma">FERMA ELSA</button></div>
+
+<script>
+var CAPITOLI = [
+ ['ar1','Benvenuto','Un compagno di studio','Ciao, io sono Elsa, e questo è Alidu Arius. È un compagno di studio che sta nel telefono, qualunque strumento tu abbia in mano. Ti racconto che cosa sa fare. Ci vogliono pochi minuti, e puoi fermarmi quando vuoi.','ar1'],
+ ['ar2','Come funziona','Un giro lui, un giro tu',"L'idea è semplice, si suona a turno. Quando il cartello è verde, suona Alidu Arius e tu ascolti. Quando diventa arancione, tocca a te sugli stessi accordi. Sul cartello trovi scritto l'accordo, la scala e le note buone. Se sbagli non si ferma niente, il giro torna sempre.",'ar2'],
+ ['ar3','Il tuo suono','Strumenti, volumi, velocità',"Prima di suonare si prepara il suono. Scegli lo strumento che fa gli accordi e quello che fa la melodia. Decidi quanto devono farsi sentire, e a che velocità andare. Se colleghi una cassa o una cuffia, il suono esce da lì.",'ar3'],
+ ['ar4','Che cosa studiare','Più di seicento brani',"Poi scegli la musica. Ci sono più di seicento brani, dal jazz alla canzone napoletana, e li cerchi per genere, per artista o per umore. Ci sono i modi e le scale, per costruire un giro tutto tuo. E ci sono i giri da studio, quelli che ogni musicista prima o poi incontra.",'ar4'],
+ ['ar5','Gli accordi','Decidi tu',"Gli accordi li decidi tu. Cambi tonalità, scegli una parte del brano, e su ogni accordo puoi dire quale scala usare. Puoi anche raddoppiarli. Così Alidu Arius suona su un accordo, e lo stesso accordo si ripete subito per te.",'ar5'],
+ ['ar6','Scale, arpeggi, improvvisazione','Che cosa si suona',"Che cosa si suona? Le scale, per conoscere le note. Gli arpeggi, per sentire l'ossatura dell'accordo. L'improvvisazione, per raccontare qualcosa di tuo. Con casuale decide Alidu Arius. In alcuni brani c'è anche la melodia. E con gli intervalli alleni l'orecchio e la mano, anche con il glissato.",'ar6'],
+ ['ar7','Tanti modi di allenarsi','Giochi che allenano la memoria',"Si può studiare in più maniere. Nella dissolvenza l'aiuto cala un po' alla volta, finché resti da solo. Nella frase fantasma il suono sparisce, e tu continui nella testa. Nella prova del mattino cominci tu, a memoria. Sembrano giochi, e intanto la memoria lavora.",null],
+ ['ar8','Le altre stanze','Lezione di oggi, orecchio, sera e notte',"Dalla prima pagina si entra in altre stanze. La lezione di oggi è già pronta, pezzo per pezzo. In orecchio impari a riconoscere le note. Sera e notte ti accompagna fino al sonno. La tua strada fa vedere il quadro delle dodici tonalità.",null],
+ ['ar9','Effetti e microfono','Il telefono diventa una pedaliera',"Se colleghi il basso o un microfono, il telefono diventa una piccola pedaliera. Trovi suoni caldi, distorsione, eco, riverbero e altro ancora. E se accendi il microfono durante l'esercizio, Alidu Arius ti ascolta e ti dice quali note hai preso.",'ar9'],
+ ['ar11','Comandare una tastiera','Il suono vero del tuo strumento',"Hai una tastiera elettronica? Uniscila con un cavo, e Alidu Arius la suona al posto tuo. Le manda gli accordi e la melodia, e se vuoi anche il tempo. Così studi con il suono vero del tuo strumento. Sul Mac puoi usare anche i suoni Apple e i tuoi strumenti virtuali.",'ar11'],
+ ['ar10','Chiedi a Elsa','Ogni pulsante ha la sua spiegazione',"C'è un'ultima cosa, la più utile. Se non sai a che cosa serve un pulsante, tienilo premuto un momento, o sul Mac fai clic destro. Si apre un riquadro, e te lo spiego io. Con il punto interrogativo in alto ti faccio vedere tutta la pagina. Adesso tocca a te, buona musica.",'ar10']
+];
+var box = document.getElementById('capitoli');
+CAPITOLI.forEach(function (c, i) {
+  var d = document.createElement('div'); d.className = 'capitolo'; d.id = 'c_' + c[0];
+  d.innerHTML = '<div><h3><i>' + (i + 1) + ' · ' + c[2] + '</i>' + c[1] + '</h3><p>' + c[3] + '</p><button class="ascolta" data-i="' + i + '">▶ Ascolta Elsa</button></div>' +
+    (c[4] ? '<div class="foto"><img loading="lazy" src="img/' + c[4] + '.jpg" alt="Alidu Arius: ' + c[1] + '"></div>' : '<div class="foto" style="display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 108 108" style="width:60%;opacity:.9"><use href="#logo"/></svg></div>');
+  box.appendChild(d);
+});
+
+// Elsa: un capitolo alla volta, oppure tutti in fila
+var voce = new Audio(), fila = [], ora = -1;
+var barra = document.getElementById('barra'), barraTesto = document.getElementById('barraTesto');
+function evidenzia(i) {
+  document.querySelectorAll('.capitolo').forEach(function (x) { x.classList.remove('ora'); });
+  document.querySelectorAll('.ascolta').forEach(function (b) { b.textContent = '▶ Ascolta Elsa'; });
+  if (i < 0) return;
+  var d = document.getElementById('c_' + CAPITOLI[i][0]); d.classList.add('ora');
+  d.querySelector('.ascolta').textContent = '■ Ferma';
+  d.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+function parla(i) {
+  ora = i; evidenzia(i);
+  voce.src = 'voce/' + CAPITOLI[i][0] + '.mp3'; voce.play().catch(function () {});
+  barra.classList.add('su'); barraTesto.textContent = 'Elsa racconta: ' + CAPITOLI[i][1];
+}
+function ferma() { voce.pause(); fila = []; ora = -1; evidenzia(-1); barra.classList.remove('su'); }
+voce.addEventListener('ended', function () { if (fila.length) parla(fila.shift()); else ferma(); });
+document.getElementById('ferma').onclick = ferma;
+document.getElementById('tutto').onclick = function () { fila = CAPITOLI.map(function (_, i) { return i; }); parla(fila.shift()); };
+box.addEventListener('click', function (e) {
+  var b = e.target.closest('.ascolta'); if (!b) return;
+  var i = +b.dataset.i; if (ora === i) { ferma(); return; }
+  fila = []; parla(i);
+});
+</script>
+</body>
+</html>
